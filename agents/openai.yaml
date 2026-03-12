@@ -1,0 +1,3 @@
+display_name: Image Batch SKU Organizer
+short_description: Reorganize product images by SKU and Art-Nr from Excel without changing the source folder.
+default_prompt: Organize this batch into new SKU folders with Art-Nr filenames and a CSV report, keeping the source folder unchanged.
